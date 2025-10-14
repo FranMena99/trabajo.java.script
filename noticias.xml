@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<noticias>
+  <noticia>
+    <titulo>NASA prueba componentes impresos en 3D para cohetes reutilizables</titulo>
+    <descripcion>La NASA está utilizando piezas impresas en 3D en su nuevo programa Artemis para reducir costos y peso en futuras misiones lunares.</descripcion>
+    <fecha>2025-10-05</fecha>
+    <fuente>https://www.nasa.gov</fuente>
+  </noticia>
+
+  <noticia>
+    <titulo>HP presenta nueva impresora 3D con materiales sostenibles</titulo>
+    <descripcion>HP ha lanzado una impresora 3D industrial que utiliza plásticos reciclados, reduciendo hasta un 40% el desperdicio de material.</descripcion>
+    <fecha>2025-09-28</fecha>
+    <fuente>https://www.hp.com</fuente>
+  </noticia>
+
+  <noticia>
+    <titulo>General Electric (GE), una de las empresas más grandes del mundo utiliza impresión 3D en su fabricación.</titulo>
+    <descripcion>GE ha implementado la impresión 3D para producir piezas complejas y personalizadas, mejorando la eficiencia y reduciendo costos.</descripcion>
+    <fecha>2025-09-15</fecha>
+    <fuente>https://www.ge.com/</fuente>
+  </noticia>
+
+  <noticia>
+    <titulo>Investigadores crean casas modulares impresas en 3D en 48 horas</titulo>
+    <descripcion>Un equipo europeo ha desarrollado un sistema de construcción con impresión 3D capaz de crear viviendas completas en solo dos días.</descripcion>
+    <fecha>2025-09-10</fecha>
+    <fuente>https://www.3dprintingindustry.com</fuente>
+  </noticia>
+</noticias>

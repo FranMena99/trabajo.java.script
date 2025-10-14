@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto</title>
+    <link rel="stylesheet" href="../css/presupuesto.css">
+</head>
+<body>
+     <header>
+        <div class="container0">
+            <p class="logo">3PrintingD</p>
+            <nav>
+                <a href="../index.html">Inicio</a>
+                <a href="./galeria.html">Galeria</a>
+                <a href="./contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <form id="formPresupuesto" novalidate>
+    <h2>Formulario de Contacto y Presupuesto</h2>
+
+    <!-- DATOS DE CONTACTO -->
+    <fieldset>
+      <legend>Datos de contacto</legend>
+
+      <label for="nombre">Nombre *</label>
+      <input type="text" id="nombre" name="nombre" maxlength="15" required placeholder="Tu nombre (máx. 15 letras)" />
+
+      <label for="apellidos">Apellidos *</label>
+      <input type="text" id="apellidos" name="apellidos" maxlength="40" required placeholder="Tus apellidos (máx. 40 letras)" />
+
+      <label for="telefono">Teléfono *</label>
+      <input type="tel" id="telefono" name="telefono" maxlength="9" required placeholder="Ej: 612345678" />
+
+      <label for="email">Correo electrónico *</label>
+      <input type="email" id="email" name="email" required placeholder="nombre_apellido@ejemplo.com" />
+    </fieldset>
+
+    <!-- PRESUPUESTO -->
+    <fieldset>
+      <legend>Presupuesto</legend>
+
+      <label for="producto">Producto *</label>
+      <select id="producto" name="producto" required>
+        <option value="">-- Selecciona un producto --</option>
+        <option value="5">Pieza básica</option>
+        <option value="9">Pieza personalizada</option>
+        <option value="15">Pieza material específico</option>
+      </select>
+
+      <label for="plazo">Plazo de entrega (meses) *</label>
+      <input type="number" id="plazo" name="plazo" min="1" max="24" required />
+
+      <div class="extras">
+        <p><strong>Extras:</strong></p>
+        <label><input type="checkbox" class="extra" value="3">Luz integrada (3€)</label>
+        <label><input type="checkbox" class="extra" value="4">Boquilla 0.2mm (Más detalle 4€)</label>
+        <label><input type="checkbox" class="extra" value="2">TimeLapse del proceso (2€)</label>
+      </div>
+
+      <label for="presupuestoFinal">Presupuesto total (€):</label>
+      <input type="text" id="presupuestoFinal" name="presupuestoFinal" readonly value="0" />
+    </fieldset>
+
+    <!-- CONDICIONES Y ENVÍO -->
+    <fieldset>
+      <legend>Condiciones</legend>
+      <div class="condiciones">
+        <label><input type="checkbox" id="condiciones" required> Acepto las condiciones y la política de privacidad *</label>
+      </div>
+
+      <div class="botones">
+        <button type="submit">Enviar</button>
+        <button type="reset">Restablecer</button>
+      </div>
+    </fieldset>
+
+    <div id="mensaje" class="success"></div>
+  </form>
+
+  <footer>
+
+        <div class="container1">
+        <p>Calle de las Aldefas 2 ,29200 Antequera, Málaga</p>
+        <a href="https://www.instagram.com/3printingd?igsh=N2tibXM0ZGRseXlv&utm_source=qr" target="_blank">
+        <img class="icono1" src="../assets/instagram.png" alt="Instagram"></a>
+
+         <a href="https://x.com/mlf0000?s=11" target="_blank">
+         <img class="icono2" src="../assets/X.webp" alt="Twitter"></a>
+
+         <p> &copy; 3PrintngD</p>
+         <p>Esta página está protegida por derechos de autor</p>
+
+        </div>
+
+  </footer>
+    
+    <script src="../js/presupuesto.js"></script>
+</body>
+</html>
